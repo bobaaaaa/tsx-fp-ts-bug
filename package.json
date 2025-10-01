@@ -1,0 +1,13 @@
+{
+  "name": "tsx-fp-ts-bug",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "tsx index.ts"
+  },
+  "dependencies": {
+    "tsx": "4.20.6",
+    "fp-ts": "2.16.11"
+  },
+  "license": "ISC"
+}
